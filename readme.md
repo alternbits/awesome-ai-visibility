@@ -74,6 +74,7 @@ This is the core commercial category — dashboards that run prompts against mul
 
 ### Open-Source Tools
 
+- [**Akii AI Visibility**](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/ai-visibility) - MIT-licensed Claude Code skill that labels engine-by-engine public-signal proxy estimates and reports connected Ahrefs Brand Radar observations when available.
 - [**Elmo**](https://github.com/elmohq/elmo) — Self-hosted, MIT-licensed AI-visibility tracker. Runs prompts against ChatGPT, Claude, Perplexity, Gemini, Copilot, and Google AI Overviews via your own API keys, so your prompt history and results stay on your own infrastructure — a transparent, auditable alternative to closed dashboards.
 - [**geo-aeo-tracker**](https://github.com/danishashko/geo-aeo-tracker) — Local-first, Next.js-based AI-visibility dashboard tracking six AI models via scraping APIs, with a built-in site-audit crawler.
 - [**AI Visibility topic page on GitHub**](https://github.com/topics/ai-visibility) — Browse the `ai-visibility` topic directly for the newest self-hosted trackers and citation-testing CLIs — this is a young, fast-moving corner of open source.
