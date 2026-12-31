@@ -77,6 +77,7 @@ This is the core commercial category — dashboards that run prompts against mul
 - [**Elmo**](https://github.com/elmohq/elmo) — Self-hosted, MIT-licensed AI-visibility tracker. Runs prompts against ChatGPT, Claude, Perplexity, Gemini, Copilot, and Google AI Overviews via your own API keys, so your prompt history and results stay on your own infrastructure — a transparent, auditable alternative to closed dashboards.
 - [**geo-aeo-tracker**](https://github.com/danishashko/geo-aeo-tracker) — Local-first, Next.js-based AI-visibility dashboard tracking six AI models via scraping APIs, with a built-in site-audit crawler.
 - [**AI Visibility topic page on GitHub**](https://github.com/topics/ai-visibility) — Browse the `ai-visibility` topic directly for the newest self-hosted trackers and citation-testing CLIs — this is a young, fast-moving corner of open source.
+- [**U.S. Local Healthcare & Beauty AI Search Visibility Benchmarks (2026)**](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) — Open-source (CC BY 4.0, Zenodo DOI `10.5281/zenodo.25267294`) empirical benchmark dataset disclosing full prompt methodology across 580 CMS NPI healthcare practices and NYC beauty queries in ChatGPT and Gemini.
 
 ## Measurement Methodology
 
